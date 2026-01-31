@@ -1,0 +1,256 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Senior Frontend Developer",
+      "companyId": 1,
+      "location": "New York, NY",
+      "jobType": "Remote",
+      "salary": 150000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "GraphQL"],
+      "postedDate": "2023-10-26T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Backend Developer",
+      "companyId": 2,
+      "location": "San Francisco, CA",
+      "jobType": "Onsite",
+      "salary": 130000,
+      "experienceLevel": "Mid",
+      "skills": ["Node.js", "Express", "MongoDB"],
+      "postedDate": "2023-10-25T09:00:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Full Stack Developer",
+      "companyId": 3,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 120000,
+      "experienceLevel": "Mid",
+      "skills": ["React", "TypeScript", "Node.js"],
+      "postedDate": "2023-10-24T08:00:00Z"
+    },
+    {
+      "id": 4,
+      "title": "UI Engineer",
+      "companyId": 4,
+      "location": "Austin, TX",
+      "jobType": "Hybrid",
+      "salary": 95000,
+      "experienceLevel": "Junior",
+      "skills": ["HTML", "CSS", "JavaScript"],
+      "postedDate": "2023-10-23T07:00:00Z"
+    },
+    {
+      "id": 5,
+      "title": "React Developer",
+      "companyId": 1,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 110000,
+      "experienceLevel": "Mid",
+      "skills": ["React", "JavaScript"],
+      "postedDate": "2023-10-22T06:00:00Z"
+    },
+    {
+      "id": 6,
+      "title": "DevOps Engineer",
+      "companyId": 5,
+      "location": "Seattle, WA",
+      "jobType": "Onsite",
+      "salary": 140000,
+      "experienceLevel": "Senior",
+      "skills": ["AWS", "Docker", "Kubernetes"],
+      "postedDate": "2023-10-21T05:00:00Z"
+    },
+    {
+      "id": 7,
+      "title": "Software Engineer",
+      "companyId": 2,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 100000,
+      "experienceLevel": "Junior",
+      "skills": ["JavaScript", "React"],
+      "postedDate": "2023-10-20T04:00:00Z"
+    },
+    {
+      "id": 8,
+      "title": "Frontend Engineer",
+      "companyId": 3,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 125000,
+      "experienceLevel": "Mid",
+      "skills": ["React", "TypeScript", "Redux"],
+      "postedDate": "2023-10-19T03:00:00Z"
+    },
+    {
+      "id": 9,
+      "title": "QA Engineer",
+      "companyId": 4,
+      "location": "Boston, MA",
+      "jobType": "Hybrid",
+      "salary": 90000,
+      "experienceLevel": "Mid",
+      "skills": ["Testing", "Cypress"],
+      "postedDate": "2023-10-18T02:00:00Z"
+    },
+    {
+      "id": 10,
+      "title": "Product Engineer",
+      "companyId": 5,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 135000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "Node.js"],
+      "postedDate": "2023-10-17T01:00:00Z"
+    },
+    {
+      "id": 11,
+      "title": "Junior Web Developer",
+      "companyId": 1,
+      "location": "Chicago, IL",
+      "jobType": "Onsite",
+      "salary": 70000,
+      "experienceLevel": "Junior",
+      "skills": ["HTML", "CSS", "JavaScript"],
+      "postedDate": "2023-10-16T00:00:00Z"
+    },
+    {
+      "id": 12,
+      "title": "Mobile App Developer",
+      "companyId": 2,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 115000,
+      "experienceLevel": "Mid",
+      "skills": ["React Native", "JavaScript"],
+      "postedDate": "2023-10-15T10:00:00Z"
+    },
+    {
+      "id": 13,
+      "title": "Cloud Engineer",
+      "companyId": 3,
+      "location": "Denver, CO",
+      "jobType": "Hybrid",
+      "salary": 145000,
+      "experienceLevel": "Senior",
+      "skills": ["AWS", "Terraform"],
+      "postedDate": "2023-10-14T09:00:00Z"
+    },
+    {
+      "id": 14,
+      "title": "Data Engineer",
+      "companyId": 4,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 155000,
+      "experienceLevel": "Senior",
+      "skills": ["Python", "Spark"],
+      "postedDate": "2023-10-13T08:00:00Z"
+    },
+    {
+      "id": 15,
+      "title": "UI Developer",
+      "companyId": 5,
+      "location": "Miami, FL",
+      "jobType": "Hybrid",
+      "salary": 98000,
+      "experienceLevel": "Mid",
+      "skills": ["React", "CSS"],
+      "postedDate": "2023-10-12T07:00:00Z"
+    },
+    {
+      "id": 16,
+      "title": "Software Developer",
+      "companyId": 1,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 105000,
+      "experienceLevel": "Mid",
+      "skills": ["React", "JavaScript"],
+      "postedDate": "2023-10-11T06:00:00Z"
+    },
+    {
+      "id": 17,
+      "title": "Systems Engineer",
+      "companyId": 2,
+      "location": "Dallas, TX",
+      "jobType": "Onsite",
+      "salary": 125000,
+      "experienceLevel": "Senior",
+      "skills": ["Linux", "Networking"],
+      "postedDate": "2023-10-10T05:00:00Z"
+    },
+    {
+      "id": 18,
+      "title": "Tech Lead",
+      "companyId": 3,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 170000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "Architecture"],
+      "postedDate": "2023-10-09T04:00:00Z"
+    },
+    {
+      "id": 19,
+      "title": "Support Engineer",
+      "companyId": 4,
+      "location": "Phoenix, AZ",
+      "jobType": "Onsite",
+      "salary": 65000,
+      "experienceLevel": "Junior",
+      "skills": ["Support", "Troubleshooting"],
+      "postedDate": "2023-10-08T03:00:00Z"
+    },
+    {
+      "id": 20,
+      "title": "Engineering Manager",
+      "companyId": 5,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 180000,
+      "experienceLevel": "Senior",
+      "skills": ["Leadership", "React"],
+      "postedDate": "2023-10-07T02:00:00Z"
+    }
+  ],
+  "companies": [
+    {
+      "id": 1,
+      "name": "Tech Solutions Inc.",
+      "size": "1000+",
+      "description": "A leading provider of innovative tech solutions."
+    },
+    {
+      "id": 2,
+      "name": "CloudNine Systems",
+      "size": "500+",
+      "description": "Cloud-native software company."
+    },
+    {
+      "id": 3,
+      "name": "NextGen Labs",
+      "size": "200+",
+      "description": "Startup focused on next-generation applications."
+    },
+    {
+      "id": 4,
+      "name": "WebWorks",
+      "size": "100+",
+      "description": "Web and UI focused agency."
+    },
+    {
+      "id": 5,
+      "name": "EnterpriseSoft",
+      "size": "2000+",
+      "description": "Enterprise-grade software solutions."
+    }
+  ]
+}
